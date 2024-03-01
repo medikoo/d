@@ -19,8 +19,8 @@
 		"type": "^2.7.2"
 	},
 	"devDependencies": {
-		"eslint": "^5.16.0",
-		"eslint-config-medikoo": "^2.3.0",
+		"eslint": "^8.57.0",
+		"eslint-config-medikoo": "^4.2.0",
 		"git-list-updated": "^1.1.2",
 		"husky": "^2.4.1",
 		"lint-staged": "^8.2.1",
