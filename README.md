@@ -15,28 +15,18 @@ Defining properties with descriptors is very verbose:
 var Account = function () {};
 Object.defineProperties(Account.prototype, {
   deposit: {
-    value: function () {
-      /* ... */
-    },
+    value: function () { /* ... */ },
     configurable: true,
     enumerable: false,
     writable: true
   },
   withdraw: {
-    value: function () {
-      /* ... */
-    },
+    value: function () { /* ... */ },
     configurable: true,
     enumerable: false,
     writable: true
   },
-  balance: {
-    get: function () {
-      /* ... */
-    },
-    configurable: true,
-    enumerable: false
-  }
+  balance: { get: function () { /* ... */ }, configurable: true, enumerable: false }
 });
 ```
 
@@ -47,15 +37,9 @@ var d = require("d");
 
 var Account = function () {};
 Object.defineProperties(Account.prototype, {
-  deposit: d(function () {
-    /* ... */
-  }),
-  withdraw: d(function () {
-    /* ... */
-  }),
-  balance: d.gs(function () {
-    /* ... */
-  })
+  deposit: d(function () { /* ... */ }),
+  withdraw: d(function () { /* ... */ }),
+  balance: d.gs(function () { /* ... */ })
 });
 ```
 
