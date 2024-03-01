@@ -13,10 +13,7 @@
 		"meta",
 		"properties"
 	],
-	"repository": {
-		"type": "git",
-		"url": "git://github.com/medikoo/d.git"
-	},
+	"repository": "medikoo/d",
 	"dependencies": {
 		"es5-ext": "^0.10.50",
 		"type": "^1.0.1"
