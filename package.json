@@ -16,7 +16,7 @@
 	"repository": "medikoo/d",
 	"dependencies": {
 		"es5-ext": "^0.10.50",
-		"type": "^1.0.1"
+		"type": "^2.7.2"
 	},
 	"devDependencies": {
 		"eslint": "^5.16.0",
