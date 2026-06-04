@@ -3,8 +3,8 @@
 var isPlainFunction = require("type/plain-function/is")
   , ensureValue     = require("type/value/ensure")
   , isValue         = require("type/value/is")
-  , map             = require("es5-ext/object/map")
-  , contains        = require("es5-ext/string/#/contains");
+  , map             = require("./_utils").map
+  , contains        = require("./_utils").contains;
 
 var call = Function.prototype.call
   , defineProperty = Object.defineProperty
@@ -84,14 +84,14 @@ define = function (name, options) {
 	};
 	if (options.desc) {
 		desc = {
-			configurable: contains.call(options.desc, "c"),
-			enumerable: contains.call(options.desc, "e")
+			configurable: contains(options.desc, "c"),
+			enumerable: contains(options.desc, "e")
 		};
 		if (cacheName === name) {
-			desc.writable = contains.call(options.desc, "w");
+			desc.writable = contains(options.desc, "w");
 			desc.value = null;
 		} else {
-			writable = contains.call(options.desc, "w");
+			writable = contains(options.desc, "w");
 			desc.get = dgs.get;
 			desc.set = dgs.set;
 		}

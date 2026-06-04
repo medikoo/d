@@ -2,9 +2,9 @@
 
 var isValue         = require("type/value/is")
   , isPlainFunction = require("type/plain-function/is")
-  , assign          = require("es5-ext/object/assign")
-  , normalizeOpts   = require("es5-ext/object/normalize-options")
-  , contains        = require("es5-ext/string/#/contains");
+  , assign          = require("./_utils").assign
+  , normalizeOpts   = require("./_utils").normalizeOptions
+  , contains        = require("./_utils").contains;
 
 var d = (module.exports = function (dscr, value/*, options*/) {
 	var c, e, w, options, desc;
@@ -16,9 +16,9 @@ var d = (module.exports = function (dscr, value/*, options*/) {
 		options = arguments[2];
 	}
 	if (isValue(dscr)) {
-		c = contains.call(dscr, "c");
-		e = contains.call(dscr, "e");
-		w = contains.call(dscr, "w");
+		c = contains(dscr, "c");
+		e = contains(dscr, "e");
+		w = contains(dscr, "w");
 	} else {
 		c = w = true;
 		e = false;
@@ -50,8 +50,8 @@ d.gs = function (dscr, get, set/*, options*/) {
 		set = undefined;
 	}
 	if (isValue(dscr)) {
-		c = contains.call(dscr, "c");
-		e = contains.call(dscr, "e");
+		c = contains(dscr, "c");
+		e = contains(dscr, "e");
 	} else {
 		c = true;
 		e = false;

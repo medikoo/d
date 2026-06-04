@@ -3,9 +3,9 @@
 var isValue             = require("type/value/is")
   , ensureValue         = require("type/value/ensure")
   , ensurePlainFunction = require("type/plain-function/ensure")
-  , copy                = require("es5-ext/object/copy")
-  , normalizeOptions    = require("es5-ext/object/normalize-options")
-  , map                 = require("es5-ext/object/map");
+  , copy                = require("./_utils").copy
+  , normalizeOptions    = require("./_utils").normalizeOptions
+  , map                 = require("./_utils").map;
 
 var bind = Function.prototype.bind
   , defineProperty = Object.defineProperty
